@@ -1,0 +1,71 @@
+# Секреты и локальная конфигурация окружения
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.local
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Локальные настройки IDE и редакторов
+.idea/
+.vscode/
+.vs/
+*.iml
+*.suo
+*.user
+*.swp
+*.swo
+*~
+
+# Служебные файлы ОС
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Логи, временные файлы и резервные копии
+logs/
+*.log
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+
+# Зависимости, кэши и результаты сборки
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+/build/
+/dist/
+/out/
+/coverage/
+.coverage
+.coverage.*
+htmlcov/
+
+# Локальные базы данных и резервные выгрузки
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+/backups/
+/dumps/
